@@ -1,0 +1,11 @@
+[[stages]]
+id = "C01"
+status = "READY"
+after = []
+outputs = ["eligibility.md"]
+
+[[stages]]
+id = "A05"
+status = "NOT_STARTED"
+after = ["C01"]
+outputs = ["comparison.csv", "group_changes.csv", "hypotheses.md"]
